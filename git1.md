@@ -6,3 +6,8 @@
 # 저장소 생성
 git init
 '''
+
+
+'''sh
+git branch
+'''
